@@ -608,5 +608,26 @@
     "file": "birdbrain.mp3",
     "added": "2026-12-12",
     "length": 256
+  },
+  {
+    "title": "Know My Name",
+    "artist": "True Damage, League of Legends",
+    "file": "know-my-name.mp3",
+    "added": "2026-12-13",
+    "length": 257
+  },
+  {
+    "title": "Blue Hair",
+    "artist": "TV Girl",
+    "file": "blue-hair.mp3",
+    "added": "2026-12-13",
+    "length": 220
+  },
+  {
+    "title": "Cigarettes out the Window",
+    "artist": "TV Girl",
+    "file": "cigarettes-out-the-window.mp3",
+    "added": "2026-12-13",
+    "length": 199
   }
 ]
